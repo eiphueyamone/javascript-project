@@ -1,0 +1,1204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Pizza - Free Bootstrap 4 Template by Colorlib</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Nothing+You+Could+Do" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
+    <link rel="stylesheet" href="css/jquery.timepicker.css">
+
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>table{color:white;}
+    #table {margin-left: 300px;}
+      th, td{ width: 200px;}
+      th{color: aqua;}
+        input{width: 200px;}
+        button{margin-left: 600px;
+            width: 200px;height: 50px;}
+            span{color: red;}
+			th{text-align:center;}
+        
+    </style>
+  </head>
+  <body>
+  	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+	    <div class="container">
+		      <a class="navbar-brand" href="index.html"><span class="flaticon-pizza-1 mr-1"></span>Pizza<br><small>Delicous</small></a>
+		      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+		        <span class="oi oi-menu"></span> Menu
+		      </button>
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav ml-auto">
+	          <li class="nav-item active"><a href="index.html" class="nav-link">Home</a></li>
+	          <li class="nav-item"><a href="menu.html" class="nav-link">Menu</a></li>
+	          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+	          
+	          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+	          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+			  <li class="nav-item"><a href="Order.html" class="nav-link">Order</a></li>
+	        </ul>
+	      </div>
+		  </div>
+	  </nav>
+    <!-- END nav -->
+    <table>
+        <tr>
+            <td>Customer Name<input type="text" id="cname" onfocus="changeColor1()" placeholder="Please Enter Your Name"><span id="noti1"></span></td><td></td>
+            <td>Address<input type="text" id="address" onfocus="changeColor2()" placeholder="Please Enter Your Address"><span id="noti2"></span></td><td></td>
+            <td>Phone Number<input type="tel" id="phone" onfocus="changeColor3()" placeholder="Please Enter Your PhoneNo"><span id="noti3"></span></td><td></td>
+        </tr>
+    </table><br><br>
+
+    <table border="1" id="table">
+        <tr><th>Pizza Name</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Total</th>
+        </tr>
+        <tr><td>Itallian Pizza</td>
+            <td id="quantity"><input type="text" id="price1" onfocus="changeColor4()" placeholder="0" onkeyup="Price1()"></td>
+            <td id="iprice">6000 kyats</td>
+            <td id="itotal"><input type="text" id="tprice1"  placeholder="0"></td>
+        </tr>
+        <tr><td>Greek Pizza</td>
+            <td id="quantity"><input type="text" id="price2" onfocus="changeColor5()" placeholder="0" onkeyup="Price2()"></td>
+            <td id="iprice">8000 kyats</td>
+            <td id="itotal"><input type="text" id="tprice2"  placeholder="0"></td>
+        </tr>
+        <tr><td>Caucasian Pizza</td>
+            <td id="quantity"><input type="text" id="price3" onfocus="changeColor6()" placeholder="0" onkeyup="Price3()"></td>
+            <td id="iprice">6500 kyats</td>
+            <td id="itotal"><input type="text" id="tprice3" placeholder="0"></td>
+        </tr>
+        <tr><td>American Pizza</td>
+            <td id="quantity"><input type="number" id="price4" onfocus="changeColor7()" placeholder="0" onkeyup="Price4()"></td>
+            <td id="iprice">9000 kyats</td>
+            <td id="itotal"><input type="text" id="tprice4"  placeholder="0"></td>
+        </tr>
+        <tr><td>Tomatoe Pie</td>
+            <td id="quantity"><input type="text" id="price5" onfocus="changeColor8()" placeholder="0" onkeyup="Price5()"></td>
+            <td id="iprice">5000 kyats</td>
+            <td id="itotal"><input type="text" id="tprice5" placeholder="0"></td>
+        </tr>
+        <tr><td>Margherita</td>
+            <td id="quantity"><input type="text" id="price6"onfocus="changeColor9()" placeholder="0" onkeyup="Price6()"></td>
+            <td id="iprice">7500 kyats</td>
+            <td id="itotal"><input type="text" id="tprice6" placeholder="0"></td>
+        </tr>
+
+        <tr><th colspan="3">Drinks</th>
+          
+      </tr>
+
+        <tr><td>Lemonade Juice</td>
+          <td id="quantity"><input type="text" id="price7"onfocus="changeColor10()" placeholder="0" onkeyup="Price7()"></td>
+          <td id="iprice">3000 kyats</td>
+          <td id="itotal"><input type="text" id="tprice7" placeholder="0"></td>
+      </tr>
+
+      <tr><td>Pineapple Juice</td>
+        <td id="quantity"><input type="text" id="price8" onfocus="changeColor11()" placeholder="0" onkeyup="Price8()"></td>
+        <td id="iprice">4500 kyats</td>
+        <td id="itotal"><input type="text" id="tprice8" placeholder="0"></td>
+    </tr>
+
+    <tr><td>Soda Drinks</td>
+      <td id="quantity"><input type="text" id="price9"onfocus="changeColor12()" placeholder="0" onkeyup="Price9()"></td>
+      <td id="iprice">2500 kyats</td>
+      <td id="itotal"><input type="text" id="tprice9" placeholder="0"></td>
+  </tr>
+
+  <tr><th colspan="3">Burgers</th>
+    
+</tr>
+
+  <tr><td>Big Mac</td>
+    <td id="quantity"><input type="text" id="price10"onfocus="changeColor13()" placeholder="0" onkeyup="Price10()"></td>
+    <td id="iprice">5000 kyats</td>
+    <td id="itotal"><input type="text" id="tprice10" placeholder="0"></td>
+</tr>
+
+<tr><td>Whopper</td>
+  <td id="quantity"><input type="text" id="price11"onfocus="changeColor14()" placeholder="0" onkeyup="Price11()"></td>
+  <td id="iprice">7500 kyats</td>
+  <td id="itotal"><input type="text" id="tprice11" placeholder="0"></td>
+</tr>
+
+<tr><td>In-N-Out Double-Double</td>
+<td id="quantity"><input type="text" id="price12"onfocus="changeColor15()"  placeholder="0" onkeyup="Price12()"></td>
+<td id="iprice">6000 kyats</td>
+<td id="itotal"><input type="text" id="tprice12" placeholder="0"></td>
+</tr>
+
+<tr><th colspan="3">Pasta</th>
+  
+</tr>
+
+<tr><td>Spaghetti Bolognese</td>
+  <td id="quantity"><input type="text" id="price13"onfocus="changeColor16()" placeholder="0" onkeyup="Price13()"></td>
+  <td id="iprice">7000 kyats</td>
+  <td id="itotal"><input type="text" id="tprice13" placeholder="0"></td>
+  </tr>
+
+  <tr><td>Nacaroni and Cheese</td>
+    <td id="quantity"><input type="text" id="price14"onfocus="changeColor17()" placeholder="0" onkeyup="Price14()"></td>
+    <td id="iprice">9500 kyats</td>
+    <td id="itotal"><input type="text" id="tprice14" placeholder="0"></td>
+    </tr>
+
+    <tr><td>Fettuccine Alfredo</td>
+      <td id="quantity"><input type="text" id="price15"onfocus="changeColor18()" placeholder="0" onkeyup="Price15()"></td>
+      <td id="iprice">8500 kyats</td>
+      <td id="itotal"><input type="text" id="tprice15" placeholder="0"></td>
+      </tr>
+
+
+        <tr>
+            <td colspan="3" align="center">Total Price</td>
+            <td><input type="text" id="tprice" placeholder="0"></td>
+        </tr>
+    </table><br><br>
+    <button id="button" onclick="confirmOrder()">Confirm</button><br><br>
+    <footer class="ftco-footer ftco-section img">
+    	<div class="overlay"></div>
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-lg-3 col-md-6 mb-5 mb-md-5">
+            <div class="ftco-footer-widget mb-4">
+              <h2 class="ftco-heading-2">About Us</h2>
+              <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+              <ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-5">
+                <li class="ftco-animate"><a href="#"><span class="icon-twitter"></span></a></li>
+                <li class="ftco-animate"><a href="#"><span class="icon-facebook"></span></a></li>
+                <li class="ftco-animate"><a href="#"><span class="icon-instagram"></span></a></li>
+              </ul>
+            </div>
+          </div>
+         
+          <div class="col-lg-2 col-md-6 mb-5 mb-md-5">
+             <div class="ftco-footer-widget mb-4 ml-md-4">
+              <h2 class="ftco-heading-2">Services</h2>
+              <ul class="list-unstyled">
+                <li><a href="#" class="py-2 d-block">Cooked</a></li>
+                <li><a href="#" class="py-2 d-block">Deliver</a></li>
+                <li><a href="#" class="py-2 d-block">Quality Foods</a></li>
+                <li><a href="#" class="py-2 d-block">Mixed</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-5 mb-md-5">
+            <div class="ftco-footer-widget mb-4">
+            	<h2 class="ftco-heading-2">Have a Questions?</h2>
+            	<div class="block-23 mb-3">
+	              <ul>
+	                <li><span class="icon icon-map-marker"></span><span class="text">203 Fake St. Mountain View, San Francisco, California, USA</span></li>
+	                <li><a href="#"><span class="icon icon-phone"></span><span class="text">+2 392 3929 210</span></a></li>
+	                <li><a href="#"><span class="icon icon-envelope"></span><span class="text">info@yourdomain.com</span></a></li>
+	              </ul>
+	            </div>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-12 text-center">
+
+            <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+  Copyright &copy; by pizzalover team</a>
+  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+	  function changeColor1(){
+        var p1=document.getElementById("cname");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor2(){
+        var p1=document.getElementById("address");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor3(){
+        var p1=document.getElementById("phone");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor4(){
+        var p1=document.getElementById("price1");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor5(){
+        var p1=document.getElementById("price2");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor6(){
+        var p1=document.getElementById("price3");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor7(){
+        var p1=document.getElementById("price4");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor8(){
+        var p1=document.getElementById("price5");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor9(){
+        var p1=document.getElementById("price6");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor10(){
+        var p1=document.getElementById("price7");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor11(){
+        var p1=document.getElementById("price8");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor12(){
+        var p1=document.getElementById("price9");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor13(){
+        var p1=document.getElementById("price10");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor14(){
+        var p1=document.getElementById("price11");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor15(){
+        var p1=document.getElementById("price12");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor16(){
+        var p1=document.getElementById("price13");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor17(){
+        var p1=document.getElementById("price14");
+        p1.style.background="orange";
+
+      }
+
+      function changeColor18(){
+        var p1=document.getElementById("price15");
+        p1.style.background="orange";
+
+      }
+        function Price1(){
+            var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            
+
+            
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+        }
+
+        function Price2(){
+          var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+        }
+
+        function Price3(){
+          var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+        }
+
+        function Price4(){
+          var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+        }
+
+        function Price5(){
+          var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+        }
+        function Price6(){
+          var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+        }
+    function Price7(){ var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+          }
+            function Price8(){ var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+          }
+            function Price9(){ var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+          }
+            function Price10(){ var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+          }
+            function Price11(){ var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+          }
+            function Price12(){ var p6=document.getElementById("price6"); 
+            var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+          }
+            function Price13(){var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p6=document.getElementById("price6");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+          }
+            function Price14(){var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p7=document.getElementById("price7");
+            var p6=document.getElementById("price6");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+          }
+            function Price15(){var p1=document.getElementById("price1");
+            var p2=document.getElementById("price2");
+            var p3=document.getElementById("price3");
+            var p4=document.getElementById("price4");
+            var p5=document.getElementById("price5");
+            var p6=document.getElementById("price6");
+            var p7=document.getElementById("price7");
+            var p8=document.getElementById("price8");
+            var p9=document.getElementById("price9");
+
+            var p10=document.getElementById("price10");
+            var p11=document.getElementById("price11");
+            var p12=document.getElementById("price12");
+            var p13=document.getElementById("price13");
+            var p14=document.getElementById("price14");
+            var p15=document.getElementById("price15");
+            var pp1=Number(p1.value)*6000;
+            var pp2=Number(p2.value)*8000;
+            var pp3=Number(p3.value)*6500;
+            var pp4=Number(p4.value)*9000;
+            var pp5=Number(p5.value)*5000;
+            var pp6=Number(p6.value)*7500;
+            var pp7=Number(p7.value)*3000;
+            var pp8=Number(p8.value)*4500;
+            var pp9=Number(p9.value)*2500;
+
+            var pp10=Number(p10.value)*5000;
+            var pp11=Number(p11.value)*7500;
+            var pp12=Number(p12.value)*6000;
+
+            var pp13=Number(p13.value)*7000;
+            var pp14=Number(p14.value)*9500;
+            var pp15=Number(p15.value)*8500;
+            
+
+
+            document.getElementById("tprice1").value=pp1;
+            document.getElementById("tprice2").value=pp2;
+            document.getElementById("tprice3").value=pp3;
+            document.getElementById("tprice4").value=pp4;
+            document.getElementById("tprice5").value=pp5;
+            document.getElementById("tprice6").value=pp6;
+            
+            document.getElementById("tprice7").value=pp7;
+            document.getElementById("tprice8").value=pp8;
+            document.getElementById("tprice9").value=pp9;
+            document.getElementById("tprice10").value=pp10;
+            document.getElementById("tprice11").value=pp11;
+            document.getElementById("tprice12").value=pp12;
+
+            document.getElementById("tprice13").value=pp13;
+            document.getElementById("tprice14").value=pp14;
+            document.getElementById("tprice15").value=pp15;
+            document.getElementById("tprice").value=pp1+pp2+pp3+pp4+pp5+pp6+pp7+pp8+pp9+pp10+pp11+pp12+pp13+pp14+pp15;
+          }
+        function confirmOrder(){
+          var name=document.getElementById("cname");
+          var address=document.getElementById("address");
+          var phone=document.getElementById("phone");
+          var noti1=document.getElementById("noti1");
+          var noti2=document.getElementById("noti2");
+          var noti3=document.getElementById("noti3");
+           if(name.value=="" || address=="" || phone=="") {
+              noti1.innerHTML="*Please Enter Your name";
+              noti2.innerHTML="*Please Enter Your address";
+              noti3.innerHTML="*Please Enter Your Phone No";
+
+           }
+
+          else{
+
+            var c=confirm("Your Name:"+name.value+"\n"+"Your address:"+address.value+"\n Your PhoneNo:"+phone.value+"\n Are you sure to order?");
+            if(c)
+             alert("ThankYou for your oder !! \n Have a nice Day");
+
+          }
+      }
+        function myFuntion(){
+          document.getElementById("price1").value=1;
+        }
+    </script>
+    
+</body>
+</html>
